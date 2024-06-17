@@ -1,5 +1,5 @@
 # GameServer (IOCPServer 클래스를 상속)
-### 좀비 관련 동작을 처리하는 워커 스레드 생성
+### ⚙좀비 관련 동작을 처리하는 워커 스레드 생성
 ### 📄Code
 
 <details>
@@ -67,7 +67,7 @@ void GameServer::ZombieThread()
 
 ---
 
-### 패킷을 타입에 따라 처리하는 함수 정의
+### ⚙패킷을 타입에 따라 처리하는 함수 정의
 ### 📄Code
 <details>
     <summary> key가 패킷 타입인 맵에 패킷 별 처리를 수행하는 함수 포인터 저장 </summary>
@@ -134,7 +134,7 @@ bool GameServer::InitializeServer()
 
 ---
 
-### 플레이어, 좀비, 아이템과 같은 게임 내 모든 객체의 동작과 정보를 처리
+### ⚙플레이어, 좀비, 아이템과 같은 게임 내 모든 객체의 동작과 정보를 처리
 ### 📄Code
 <details>
     <summary> 플레이어 정보 동기화 함수 </summary>
