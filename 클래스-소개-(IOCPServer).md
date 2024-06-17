@@ -1,7 +1,7 @@
 # IOCPServer
 - DBConnector 객체 생성 및 초기화
 - 서버 동작을 위한 소켓 생성 및 초기화
-## Code
+## 📄Code
 
 <details>
     <summary> 소켓 생성 및 초기화 </summary>
@@ -71,12 +71,12 @@ bool IOCPServer::InitializeServer()
     </div>
 </details>
 
-<br>
+---
+
 - 클라이언트 연결을 수락하는 어셉터 스레드 생성
-<br>
 - 클라이언트가 전송한 패킷을 수신하여 처리하는 워커 스레드 생성
 
-## Code
+## 📄Code
 <details>
     <summary> 어셉터 스레드 및 워커 스레드 함수 </summary>
     <div markdown="1">
