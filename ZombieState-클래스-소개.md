@@ -38,7 +38,8 @@ public:
 
 ---
 
-### ⚙ChaseState (ZombieState 상속)
+### ⚙ChaseState
+- ZombieState를 상속받아 좀비의 플레이어 추적을 구현하는 스테이트 클래스
 - 좀비가 플레이어를 감지한 경우 좀비가 플레이어를 향해 이동하는 로직을 수행
 ### 📄Code
 
